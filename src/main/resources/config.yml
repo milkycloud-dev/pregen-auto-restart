@@ -1,0 +1,9 @@
+# Автоперезапуск, пока идёт прегенерация (очередь мода Hybrid Server Toolkit).
+# Управление: /autorestart on | off | <минуты> | status, в том числе из консоли.
+# Остановка идёт обычным stop, панель хостинга поднимает сервер сама.
+# Если все миры очереди в done (проверены по диску), перезапусков нет даже при enabled: true.
+enabled: false
+interval-minutes: 15
+# предупреждение игрокам в чат перед перезапуском
+warn-seconds: 60
+queue-file: config/notebuns_pregen.json

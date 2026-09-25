@@ -1,0 +1,16 @@
+name: NoteBunsRestart
+version: 1.0.0
+main: com.notebuns.restart.NoteBunsRestart
+api-version: '1.21'
+author: milkycloud-dev
+website: https://github.com/milkycloud-dev/pregen-auto-restart
+description: Restarts the server on an interval while world pregeneration is unfinished. Off by default.
+commands:
+  autorestart:
+    description: Автоперезапуск во время прегенерации
+    usage: "/autorestart on | off | <минуты> | status"
+    permission: notebuns.autorestart
+permissions:
+  notebuns.autorestart:
+    description: Управление автоперезапуском
+    default: op
