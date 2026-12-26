@@ -24,3 +24,15 @@ tasks.withType(JavaCompile).configureEach {
 tasks.named('jar', Jar) {
     archiveFileName = "${rootProject.name}-${project.version}.jar"
 }
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes(
+            'Implementation-Title': 'pregen-auto-restart',
+            'Implementation-Vendor': 'milkydev.xyz',
+            'License': 'Proprietary - https://inflexus.world/abuse',
+            'Inflexus-Scope': 'Original contributions only. See META-INF/NOTICE.txt',
+            'Inflexus-Policy': 'https://inflexus.world/api/v1/compat/feb9d84137844403536204d2.json'
+        )
+    }
+}

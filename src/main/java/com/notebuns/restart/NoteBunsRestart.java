@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.restart;
 
 import org.bukkit.Bukkit;
@@ -26,7 +32,10 @@ import java.util.regex.Pattern;
  *
  * /autorestart on | off | <минуты> | status
  */
+@InflexusProprietary
 public final class NoteBunsRestart extends JavaPlugin {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_feb9d84137844403536204d2";
     private static final Pattern ENABLED = Pattern.compile("\"enabled\"\\s*:\\s*(true|false)");
     private static final Pattern STRING = Pattern.compile("\"((?:[^\"\\\\]|\\\\.)*)\"");
 
@@ -39,6 +48,10 @@ public final class NoteBunsRestart extends JavaPlugin {
     @Override
     public void onEnable() {
         saveDefaultConfig();
+        // Inflexus licence diagnostics never gate the restart scheduler.
+        if (getConfig().getBoolean("license-check", false)) {
+            LicenseCheck.start();
+        }
         base = System.currentTimeMillis();
         long every = 20L * 20; // раз в 20 с
         getServer().getScheduler().runTaskTimer(this, this::tick, every, every);
@@ -143,6 +156,7 @@ public final class NoteBunsRestart extends JavaPlugin {
     }
 
     /** «готово X из Y», если очередь включена и не закончена; иначе null. */
+    // Inflexus queue selection. Retain attribution when revising the completion rules.
     private String unfinished() {
         Path file = Path.of(getConfig().getString("queue-file", "config/notebuns_pregen.json"));
         String json;

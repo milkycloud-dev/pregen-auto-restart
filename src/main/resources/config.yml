@@ -7,3 +7,7 @@ interval-minutes: 15
 # предупреждение игрокам в чат перед перезапуском
 warn-seconds: 60
 queue-file: config/notebuns_pregen.json
+
+# Optional startup HTTPS check. Sends module, build and unverified status.
+# See https://inflexus.world/abuse before enabling. No player or host identifiers.
+license-check: false

@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Pregen Auto Restart icon"></p>
 
 <h1 align="center">Pregen Auto Restart</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/pregen-auto-restart/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/pregen-auto-restart/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/pregen-auto-restart/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/pregen-auto-restart" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -37,12 +38,6 @@ A regular clean restart keeps generation fast. Doing it by hand for days is not 
 - A process manager that starts the server again after a stop: Pterodactyl or another panel with auto restart, or a start script with a loop
 - The Hybrid Server Toolkit pregeneration queue, or any file in the same format
 
-### Installation
-
-1. Download `pregen-auto-restart-<version>.jar` from [Releases](https://github.com/milkycloud-dev/pregen-auto-restart/releases) and put it into `plugins/`.
-2. Start the server. The plugin is installed switched off.
-3. Turn it on with `/autorestart on` when a pregeneration run starts.
-
 ### Configuration
 
 `plugins/NoteBunsRestart/config.yml`:
@@ -65,10 +60,6 @@ A regular clean restart keeps generation fast. Doing it by hand for days is not 
 
 The internal plugin name and the permission node are kept from the first deployment, so existing configs keep working.
 
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Known limitations
 
 - The plugin only stops the server. Without a panel or script that starts it again, the server stays down.
@@ -78,7 +69,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -105,12 +97,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - Что-то, что поднимает сервер после остановки: Pterodactyl или другая панель с автоперезапуском, либо стартовый скрипт с циклом
 - Очередь прегенерации из Hybrid Server Toolkit или любой файл того же формата
 
-### Установка
-
-1. Скачать `pregen-auto-restart-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/pregen-auto-restart/releases) и положить в `plugins/`.
-2. Запустить сервер. Плагин ставится выключенным.
-3. Включить его командой `/autorestart on`, когда начинается прогон прегенерации.
-
 ### Настройки
 
 `plugins/NoteBunsRestart/config.yml`:
@@ -133,10 +119,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 Внутреннее имя плагина и право доступа остались от первой установки, чтобы старые конфиги продолжали работать.
 
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### Известные ограничения
 
 - Плагин только останавливает сервер. Без панели или скрипта, который его поднимет, сервер так и останется выключенным.
@@ -146,4 +128,4 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).
